@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AI Side Hustle Workflows</title>
+<link>https://nubdub47.github.io/ai-side-hustle-workflows/</link>
+<atom:link href="https://nubdub47.github.io/ai-side-hustle-workflows/feed.xml" rel="self" type="application/rss+xml"/>
+<description>One step-by-step AI workflow for creators and side-hustlers in every episode, researched from official sources. The two hosts are AI-generated voices, not real people, made with Google Gemini Notebook. Jorsh approves every episode before it goes out, and each episode's notes show how the podcast was made so you can build your own. These are workflows to try, not promises of views or income.</description>
+<language>en-us</language>
+<itunes:subtitle>One step-by-step workflow for creators every episode</itunes:subtitle>
+<itunes:author>Jorsh</itunes:author>
+<itunes:owner><itunes:name>Jorsh</itunes:name><itunes:email>aisidehustleworkflows@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://nubdub47.github.io/ai-side-hustle-workflows/cover.jpg"/>
+<itunes:category text="Technology"/>
+<itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
+<itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<item>
+<title>How to Turn One Long Video Into a Week of Shorts With AI</title>
+<description><![CDATA[<p>Turn one of your own long YouTube videos into a week of Shorts. This episode walks through six steps: get the transcript, ask an AI assistant for moments, check them yourself, cut them in the YouTube app, write titles and schedule the week. It's for solo creators and side-hustlers, including beginners. This is a researched workflow to try, not a promise of views or income.</p>
+<p>How this podcast was made<br>The hosts in this episode are AI-generated voices, not real people. Here's how it's made:<br>1. Claude, an AI assistant, gathers sources, mostly official help pages, and writes research notes.<br>2. Google Gemini Notebook turns those sources into the conversation you hear.<br>3. Claude checks a transcript against the sources, and mistakes it finds are cut or the episode is redone.<br>4. Jorsh approves every episode before it goes out.<br>AI can still get things wrong, so check the sources below before relying on a step.</p>
+<p>What it costs me (a note from Jorsh): I pay for Google AI Pro, about $20 a month in the US, and the tool that makes this audio is bundled with it. It also comes with 5 TB of storage for Gmail, Drive and Photos, plus YouTube Premium Lite in select countries. I was able to cancel my separate YouTube Premium Lite and Gmail storage subscriptions, so for me it was a really good deal. I use Claude for the research and checking, but I could have used Gemini, which is included in the $20.<br>I'm sharing this because if you're here to learn AI workflows, this podcast is one. I hope it helps you build your own. (Price and perks checked December 19, 2026. They can change.)</p>
+<p>Chapters:<br>00:00 Intro<br>02:07 What you need<br>04:05 Step 1: Get the transcript<br>05:41 Step 2: Ask an AI assistant for moments<br>08:39 Step 3: Check the list yourself<br>10:02 Step 4: Cut each Short in the YouTube app<br>13:30 Step 5: Write the titles<br>14:52 Step 6: Schedule the week<br>16:27 Limits, policies and common mistakes<br>19:16 Recap checklist</p>
+<p>Sources (all checked December 19, 2026):<br>- Create YouTube Shorts from your videos (YouTube Help): <a href="https://support.google.com/youtube/answer/12836917">https://support.google.com/youtube/answer/12836917</a><br>- Enhance your Shorts (YouTube Help): <a href="https://support.google.com/youtube/answer/16215842">https://support.google.com/youtube/answer/16215842</a><br>- View video transcripts (YouTube Help): <a href="https://support.google.com/youtube/answer/15930243">https://support.google.com/youtube/answer/15930243</a><br>- Use automatic captioning (YouTube Help): <a href="https://support.google.com/youtube/answer/6373554">https://support.google.com/youtube/answer/6373554</a><br>- Schedule video publish time (YouTube Help): <a href="https://support.google.com/youtube/answer/1270709">https://support.google.com/youtube/answer/1270709</a><br>- Upload YouTube Shorts (YouTube Help): <a href="https://support.google.com/youtube/answer/12779649">https://support.google.com/youtube/answer/12779649</a><br>- Thumbnail &amp; title tips (YouTube Help): <a href="https://support.google.com/youtube/answer/12340300">https://support.google.com/youtube/answer/12340300</a><br>- Channel monetization policies (YouTube Help): <a href="https://support.google.com/youtube/answer/1311392">https://support.google.com/youtube/answer/1311392</a><br>- Disclosing use of GenAI content (YouTube Help): <a href="https://support.google.com/youtube/answer/14328491">https://support.google.com/youtube/answer/14328491</a><br>- Upload files to Claude (Anthropic): <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">https://support.claude.com/en/articles/8241126-upload-files-to-claude</a><br>- Uploading files to ChatGPT (OpenAI): <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">https://help.openai.com/en/articles/8555545-file-uploads-faq</a></p>
+<p>Tools mentioned: YouTube app, YouTube Studio, Claude, ChatGPT</p>]]></description>
+<pubDate>Sat, 19 Dec 2026 22:31:13 +0000</pubDate>
+<guid isPermaLink="false">ai-side-hustle-workflows-ep001</guid>
+<enclosure url="https://pub-1b445ffe61994596b5a7c8e84f68180d.r2.dev/EP001.mp3" length="20014018" type="audio/mpeg"/>
+<itunes:duration>1251</itunes:duration>
+<itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
