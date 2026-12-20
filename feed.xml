@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
 <channel>
 <title>AI Side Hustle Workflows</title>
 <link>https://nubdub47.github.io/ai-side-hustle-workflows/</link>
 <atom:link href="https://nubdub47.github.io/ai-side-hustle-workflows/feed.xml" rel="self" type="application/rss+xml"/>
 <description>One step-by-step AI workflow for creators and side-hustlers in every episode, researched from official sources. The two hosts are AI-generated voices, not real people, made with Google Gemini Notebook. Jorsh approves every episode before it goes out, and each episode's notes show how the podcast was made so you can build your own. These are workflows to try, not promises of views or income.</description>
 <language>en-us</language>
+<podcast:guid>c991b0f7-d413-595e-9386-303eb3f71700</podcast:guid>
 <itunes:subtitle>One step-by-step workflow for creators every episode</itunes:subtitle>
 <itunes:author>Jorsh</itunes:author>
 <itunes:owner><itunes:name>Jorsh</itunes:name><itunes:email>aisidehustleworkflows@gmail.com</itunes:email></itunes:owner>
@@ -23,7 +24,7 @@
 <p>Tools mentioned: YouTube app, YouTube Studio, Claude, ChatGPT</p>]]></description>
 <pubDate>Sat, 19 Dec 2026 22:31:13 +0000</pubDate>
 <guid isPermaLink="false">ai-side-hustle-workflows-ep001</guid>
-<enclosure url="https://pub-1b445ffe61994596b5a7c8e84f68180d.r2.dev/EP001.mp3" length="20014018" type="audio/mpeg"/>
+<enclosure url="https://op3.dev/e,pg=c991b0f7-d413-595e-9386-303eb3f71700/pub-1b445ffe61994596b5a7c8e84f68180d.r2.dev/EP001.mp3" length="20014018" type="audio/mpeg"/>
 <itunes:duration>1251</itunes:duration>
 <itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit>
 </item>
